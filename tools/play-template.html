@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morrow Sea Play</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE   everyday and hushed: a storybook read aloud round a table, clear on one hearing
+   IDEA    the printed World Book, with the island's tide table pinned to its cover
+   PICTURE the Calm track drawn as a tide strip in the top bar; the island sketch on the cover
+   COLOUR  white page, deep-sea band #12343b, sea-glass links #0b6672, kite red #c63d2c for the marker
+   TYPE    Literata for the story, Figtree for everything said at the table
+   LAYOUT  one 720px reading column; top bar with the tide strip, tab bar along the bottom */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f181b);--ink:light-dark(#172024,#e2eae9);--soft:light-dark(#53636a,#9db0b2);--band:light-dark(#12343b,#0a2025);--bandink:#e8f1f0;--link:light-dark(#0b6672,#72cbd2);--red:light-dark(#c63d2c,#ff7b64);--hush:light-dark(#e6edef,#1a292d);--card:light-dark(#f3f6f7,#152125);--line:light-dark(#d4dde0,#2a3b3f);--water:light-dark(#8fc0ca,#2f6f7b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
+button{font:inherit;color:inherit}
+button{min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;text-align:left;font-weight:600}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+button[disabled]{opacity:.35;cursor:default}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px max(16px,env(safe-area-inset-right,0px)) 6px max(16px,env(safe-area-inset-left,0px));background:var(--band);color:var(--bandink)}
+.top button{background:none;border:0;color:var(--bandink);padding:6px 0}
+.top .home{font-weight:800;font-size:17px;white-space:nowrap}
+.top .home span{font-weight:400;opacity:.7;margin-left:6px}
+.top .tide{display:flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:6px 10px}
+.tlabel{font-size:14px;white-space:nowrap}
+.strip{display:flex;gap:3px}
+.strip i{width:11px;height:20px;border-radius:3px;background:rgba(255,255,255,.13);position:relative}
+.strip i.w{background:#3a7d8a}
+.strip i.e::before{content:"";position:absolute;top:-6px;left:3.5px;width:4px;height:4px;border-radius:50%;background:var(--bandink)}
+.strip i.on{background:#e8604b;box-shadow:0 0 0 2px #fff}
+@media(max-width:440px){.top .home span{display:none}.strip i{width:8px}.strip i.e::before{left:2px}}
+</style>
+<header class="top">
+  <button class="home" data-go="start">Morrow Sea<span>Act I</span></button>
+  <button class="tide" id="tide" data-act="calmsheet" aria-label="Calm track"><span class="tlabel">Calm <b id="calmNo">0</b></span><span class="strip" id="strip"></span></button>
+</header>
+
+<style>
+main{padding-bottom:32px}
+.read{max-width:720px;margin:0 auto;padding:24px 16px 8px}
+.crumb{margin:0 0 4px;font-size:14px;color:var(--soft)}
+h1{font:600 clamp(30px,6vw,42px)/1.08 Literata,Georgia,serif;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+h1 .no{color:var(--link);margin-right:.35em}
+h2{font:600 22px/1.2 Figtree,system-ui,sans-serif;margin:1.6em 0 .5em}
+.txt{font:18px/1.62 Literata,Georgia,serif}
+.txt p{margin:0 0 .85em}
+.txt strong{font-weight:600}
+.txt h2{font:600 22px/1.2 Figtree,system-ui,sans-serif}
+.txt ul{list-style:none;padding:0;margin:14px 0}
+.txt ul>li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0 0 10px}
+.txt ol{padding-left:1.4em}
+.txt ol>li{margin:0 0 8px}
+.scroll{overflow-x:auto;margin:12px 0 18px}
+.txt table{border-collapse:collapse;font:15px/1.4 Figtree,system-ui,sans-serif;width:100%}
+.txt th,.txt td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.txt th{font-weight:600;color:var(--soft)}
+@media(max-width:600px){.txt table{font-size:13px}.txt th,.txt td{padding:6px 4px}}
+a.ln{color:var(--link);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:pointer}
+a.ln.rule{text-decoration-style:dotted}
+a.ln.cross,a.ln.own{text-decoration-style:dashed}
+details.silent{background:var(--hush);border-radius:12px;margin:16px 0}
+details.silent>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:12px 14px;min-height:48px;cursor:pointer;font:600 15px/1.3 Figtree,system-ui,sans-serif;color:var(--soft)}
+details.silent>summary::-webkit-details-marker{display:none}
+details.silent:not([open])>summary::after{content:"Tap to read";margin-left:auto;font-weight:400;font-size:14px;white-space:nowrap}
+.eye{width:22px;height:22px;flex:none;color:var(--ink)}
+.sb{padding:2px 16px 6px}
+.sb ul>li{background:var(--bg)}
+.after{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:10px;margin:14px 0}
+.pick small{display:block;font-weight:400;color:var(--soft)}
+button.main{background:var(--band);color:var(--bandink);border-color:transparent}
+button.quiet{background:none;border-color:transparent;color:var(--soft)}
+.hint{color:var(--soft);font-size:15px;margin:0 0 10px}
+</style>
+<main id="main"><div class="read"><p class="hint">Opening the World Book…</p></div></main>
+
+<style>
+.intro{background:var(--band);color:var(--bandink)}
+.intro>div{max-width:1040px;margin:0 auto;padding:28px 16px 32px;display:grid;gap:22px;align-items:center}
+.intro h1{font-size:clamp(40px,8vw,60px);margin:0 0 10px}
+.intro p{font-size:17px;margin:0 0 6px;max-width:34em;opacity:.92}
+.intro button{background:var(--bandink);color:#12343b;border:0}
+.intro button+button{background:transparent;color:var(--bandink);border:1px solid rgba(255,255,255,.4)}
+.mapbox svg{width:100%;height:auto;display:block;border-radius:10px}
+@media(min-width:760px){.intro>div{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.places{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}
+.place{width:100%;display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:0 10px;align-items:baseline}
+.place b{font-size:22px;color:var(--link);grid-row:span 2}
+.place small{grid-column:2;color:var(--soft);font-weight:400;font-size:14px}
+details.rc{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;background:var(--card)}
+details.rc>summary{padding:12px 14px;min-height:48px;cursor:pointer;font-weight:600;display:flex;gap:10px;align-items:baseline;list-style:none}
+details.rc>summary::-webkit-details-marker{display:none}
+details.rc>summary b{color:var(--link);min-width:1.6em}
+details.rc em{margin-left:auto;font-style:normal;font-weight:400;font-size:14px;color:var(--soft);white-space:nowrap}
+details.rc.got em{color:var(--link);font-weight:600}
+details.rc .txt{padding:0 14px 6px;font-size:17px}
+.idx{list-style:none;padding:0;columns:2 15em;column-gap:24px}
+.idx li{break-inside:avoid}
+.idx a{display:flex;gap:10px;padding:8px 4px;min-height:40px;align-items:baseline;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.idx b{color:var(--link);min-width:2.6em}
+</style>
+
+<style>
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tabs button{border:0;border-radius:0;background:none;text-align:center;font-size:15px;min-height:56px;padding:6px 2px;color:var(--soft)}
+.tabs button[aria-current=page]{color:var(--link);box-shadow:inset 0 3px 0 var(--link)}
+.veil{position:fixed;inset:0;z-index:10;background:rgba(5,15,18,.5);display:flex;align-items:flex-end;justify-content:center}
+.veil[hidden]{display:none}
+.sheet{background:var(--bg);color:var(--ink);width:min(640px,100%);max-height:88vh;overflow:auto;border-radius:16px 16px 0 0;padding:20px 18px calc(18px + env(safe-area-inset-bottom,0px))}
+.sheet h2{font:600 26px/1.15 Literata,Georgia,serif;margin:0 0 8px}
+.sheet .txt{font-size:17px}
+.msg{min-height:1.4em;margin:6px 0 10px;font-weight:600;color:var(--red)}
+.track{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:14px 0}
+.track button{text-align:center;padding:4px 0;min-height:56px;display:grid;place-content:center;font-weight:800;font-size:18px}
+.track button.w{background:color-mix(in srgb,var(--water) 50%,var(--card))}
+.track button small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.track button.on{background:var(--red);color:#fff;border-color:var(--red)}
+.track button.on small{color:#fff}
+</style>
+<nav class="tabs" aria-label="Sections">
+  <button data-go="back" id="backBtn">Back</button>
+  <button data-go="start">Start</button>
+  <button data-go="map">Map</button>
+  <button data-go="rules">Rules</button>
+  <button data-go="books">Books</button>
+</nav>
+<div class="veil" id="veil" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details"></div></div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const B = {};
+D.books.forEach(b => { B[b.k] = b; b.map = {}; b.entries.forEach(e => { b.map[e.id] = e; }); });
+const CH = D.books.filter(b => b.k !== 'wb');
+const EV = {2: 182, 4: 184, 7: 187, 10: 190, 13: 193};
+const KEY = 'morrowsea-v1';
+const hot = window.claude && window.claude.hot;
+const S = {calm: 0, taken: []};
+const main = document.getElementById('main');
+const veil = document.getElementById('veil');
+const sheet = document.getElementById('sheet');
+const hist = [];
+let cur = '';
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+function load(d) {
+  if (!d || typeof d.calm !== 'number') return;
+  S.calm = Math.max(0, Math.min(13, Math.round(d.calm)));
+  S.taken = Array.isArray(d.taken) ? d.taken.filter(n => Number.isInteger(n) && n >= 1 && n <= 13) : [];
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+try { load(JSON.parse(localStorage.getItem(KEY) || 'null')); } catch (e) {}
+
+function strip() {
+  document.getElementById('calmNo').textContent = S.calm;
+  let h = '';
+  for (let i = 0; i <= 13; i++) h += `<i class="${i % 2 ? '' : 'w'} ${EV[i] ? 'e' : ''} ${i === S.calm ? 'on' : ''}"></i>`;
+  document.getElementById('strip').innerHTML = h;
+}
+
+function valid(r) {
+  if (['start', 'map', 'rules', 'books', 'parts'].includes(r)) return true;
+  let m = /^index-([a-z]+)$/.exec(r);
+  if (m) return !!B[m[1]];
+  m = /^([a-z]+)-(c?\d+)$/.exec(r);
+  return !!(m && B[m[1]]);
+}
+function setHash() { try { history.replaceState(null, '', '#' + cur); } catch (e) {} }
+function show(r) {
+  if (!valid(r)) r = 'start';
+  if (cur && cur !== r) { hist.push(cur); if (hist.length > 80) hist.shift(); }
+  cur = r; render(); setHash(); window.scrollTo(0, 0);
+}
+function back() {
+  if (!hist.length) return;
+  cur = hist.pop(); render(); setHash(); window.scrollTo(0, 0);
+}
+const route = (k, id) => `${k}-${String(id).toLowerCase()}`;
+
+function render() {
+  document.getElementById('backBtn').disabled = !hist.length;
+  const tab = cur.startsWith('index-') || cur === 'books' ? 'books' : cur === 'parts' ? 'rules' : cur;
+  document.querySelectorAll('.tabs button').forEach(b => b.toggleAttribute('aria-current', b.dataset.go === tab));
+  document.querySelectorAll('.tabs button[aria-current]').forEach(b => b.setAttribute('aria-current', 'page'));
+  if (cur === 'start') return vStart();
+  if (cur === 'map') return vMap();
+  if (cur === 'rules') return vRules();
+  if (cur === 'parts') return vParts();
+  if (cur === 'books') return vBooks();
+  let m = /^index-([a-z]+)$/.exec(cur);
+  if (m) return vIndex(m[1]);
+  m = /^([a-z]+)-(c?\d+)$/.exec(cur);
+  vEntry(m[1], m[2].toUpperCase());
+}
+
+function vEntry(k, id) {
+  const b = B[k], e = b.map[id];
+  if (!e) {
+    main.innerHTML = `<div class="read"><p class="crumb">${esc(b.name)}</p><h1>No entry ${esc(id)}</h1><p>This book has no entry ${esc(id)}. Carry on.</p></div>`;
+    return;
+  }
+  main.innerHTML = `<article class="read"><p class="crumb">${esc(b.name)}</p>
+    <h1><span class="no">${esc(e.id)}</span>${esc(e.t)}</h1>
+    <div class="txt">${e.h}</div>
+    <footer class="after">${hist.length ? '<button data-go="back">Back</button>' : ''}<button class="quiet" data-go="index-${k}">All entries in ${esc(b.name)}</button></footer></article>`;
+}
+
+function vStart() {
+  main.innerHTML = `<section class="intro"><div>
+    <div><h1>The Morrow Sea</h1>
+      <p>Act I, the starting island. A co-op story game for 1 to 4 players, read aloud.</p>
+      <p>Read the Start Here card below, pick your characters, then read the Prologue together.</p>
+      <div class="row"><button data-go="wb-0">Read the Prologue</button><button data-go="map">Explore the map</button></div></div>
+    <div class="mapbox">${D.map}</div></div></section>
+    <div class="read"><div class="txt">${D.start}</div>
+    <h2>Openings</h2><p class="hint">After the Prologue, each player reads entry 0 in their own book.</p>
+    <div class="pick">${CH.map(b => `<button data-go="${route(b.k, 0)}">${esc(b.name)}<small>Entry 0</small></button>`).join('')}</div>
+    <h2>This game</h2><p class="hint">Kept in this browser: the Calm marker is on ${S.calm}, and ${S.taken.length} of 13 rule cards are in play.</p>
+    <button data-act="reset" id="reset">New game</button></div>`;
+}
+
+function vMap() {
+  main.innerHTML = `<div class="read"><h1>The island</h1>
+    <p class="hint">Moving along a route is an action; so is exploring. Tap a place to explore it as a character.</p>
+    <div class="mapbox">${D.map}</div>
+    <ol class="places">${D.places.map(p => `<li><button class="place" data-act="place" data-n="${p.n}"><b>${p.n}</b>${esc(p.name)}<small>Routes to ${p.routes.join(', ')}</small></button></li>`).join('')}</ol></div>`;
+}
+
+function vRules() {
+  main.innerHTML = `<div class="read"><h1>Rule cards</h1>
+    <p class="hint">The story hands these out. Cards your table has taken are marked in play.</p>
+    ${D.rules.map(r => { const got = S.taken.includes(r.n); return `<details class="rc${got ? ' got' : ''}"><summary><b>${r.n}</b>${esc(r.t)}<em>${got ? 'In play' : 'Not yet'}</em></summary><div class="txt">${r.h}</div></details>`; }).join('')}
+    <div class="row"><button data-go="parts">Components and cards</button></div></div>`;
+}
+
+function vParts() { main.innerHTML = `<div class="read"><h1>Components</h1><div class="txt">${D.comp}</div></div>`; }
+
+function vBooks() {
+  main.innerHTML = `<div class="read"><h1>Books</h1>
+    <p class="hint">Every entry, by number. In play, follow the links instead, so the story can surprise you.</p>
+    <div class="pick">${D.books.map(b => `<button data-go="index-${b.k}">${esc(b.name)}<small>${b.entries.length} entries</small></button>`).join('')}</div></div>`;
+}
+
+function vIndex(k) {
+  const b = B[k];
+  main.innerHTML = `<div class="read"><p class="crumb">Books</p><h1>${esc(b.name)}</h1>
+    <ol class="idx">${b.entries.map(e => `<li><a href="#${route(k, e.id)}" data-go="${route(k, e.id)}"><b>${esc(e.id)}</b><span>${esc(e.t)}</span></a></li>`).join('')}</ol></div>`;
+}
+
+function openSheet(h) { sheet.innerHTML = h; veil.hidden = false; const f = sheet.querySelector('button'); if (f) f.focus({preventScroll: true}); }
+function closeSheet() { veil.hidden = true; sheet.innerHTML = ''; }
+
+function chooser(id, title) {
+  openSheet(`<h2>${esc(title)}</h2><p class="hint">Whose book? If it has no ${esc(id)}, carry on.</p>
+    <div class="pick">${CH.map(b => `<button data-act="lookup" data-b="${b.k}" data-id="${esc(id)}">${esc(b.name)}</button>`).join('')}</div>
+    <p class="msg" id="msg" aria-live="polite"></p><button class="quiet" data-act="close">Close</button>`);
+}
+
+function openRule(n) {
+  const r = D.rules.find(x => x.n === n);
+  if (!r) return;
+  if (!S.taken.includes(n)) { S.taken.push(n); save(); }
+  openSheet(`<p class="crumb">Rule card ${n}</p><h2>${esc(r.t)}</h2><div class="txt">${r.h}</div>
+    <div class="row"><button data-go="rules">All rule cards</button><button class="quiet" data-act="close">Close</button></div>`);
+}
+
+function calmSheet() {
+  const c = S.calm, ev = EV[c], high = c % 2 === 0;
+  let boxes = '';
+  for (let i = 0; i <= 13; i++) boxes += `<button class="${i % 2 ? '' : 'w'} ${i === c ? 'on' : ''}" data-act="setcalm" data-n="${i}" aria-label="Calm ${i}">${i}<small>${EV[i] ? 'WB ' + EV[i] : i % 2 ? '' : 'tide'}</small></button>`;
+  openSheet(`<p class="crumb">The Calm track</p><h2>Calm ${c}: ${high ? 'high tide' : 'the tide is out'}</h2>
+    <p class="hint">${high ? 'The tide is in. Anyone at a tide-shrine can bargain; a bargain moves the marker forward one box.' : 'The tide is out. Nobody can bargain until the marker reaches a wave.'}</p>
+    ${ev ? `<p class="txt"><a class="ln wb" data-k="wb" data-t="${ev}">Calm event: the first player reads World Book ${ev}</a></p>` : ''}
+    <div class="track">${boxes}</div>
+    <div class="row"><button class="main" data-act="calm" data-d="1">End of round: forward one</button><button data-act="calm" data-d="-1">Back one box</button></div>
+    <button class="quiet" data-act="close">Close</button>`);
+}
+function setCalm(n) { S.calm = Math.max(0, Math.min(13, n)); save(); strip(); calmSheet(); }
+
+function follow(k, t, b) {
+  if (k === 'rule') return openRule(Number(t));
+  if (k === 'own') return chooser(t, `Entry ${t} in your own book`);
+  if (k === 'cross') return chooser(t, `Look up ${t}`);
+  closeSheet();
+  show(route(k === 'wb' ? 'wb' : b, t));
+}
+
+function act(el) {
+  const d = el.dataset;
+  switch (d.act) {
+    case 'close': return closeSheet();
+    case 'calmsheet': return calmSheet();
+    case 'calm': return setCalm(S.calm + Number(d.d));
+    case 'setcalm': return setCalm(Number(d.n));
+    case 'lookup': {
+      if (B[d.b].map[d.id]) { closeSheet(); return show(route(d.b, d.id)); }
+      document.getElementById('msg').textContent = `${B[d.b].name}: no ${d.id} in this book. Carry on.`;
+      return;
+    }
+    case 'place': {
+      const p = D.places.find(x => x.n === Number(d.n));
+      return openSheet(`<h2>Explore ${esc(p.name)} (${p.n})</h2>
+        <p class="hint">Each character reads entry ${p.n} in their own book if it has one, and otherwise in the World Book.</p>
+        <div class="pick">${CH.map(b => `<button data-act="explore" data-b="${b.k}" data-n="${p.n}">${esc(b.name)}</button>`).join('')}<button data-act="explore" data-b="wb" data-n="${p.n}">World Book only</button></div>
+        <button class="quiet" data-act="close">Close</button>`);
+    }
+    case 'explore': { closeSheet(); return show(route(B[d.b].map[d.n] ? d.b : 'wb', d.n)); }
+    case 'reset': {
+      if (el.dataset.armed) { S.calm = 0; S.taken = []; save(); strip(); return vStart(); }
+      el.dataset.armed = '1';
+      el.textContent = 'Tap again: Calm back to 0, every rule card back in the box';
+      return;
+    }
+  }
+}
+
+document.addEventListener('click', ev => {
+  const a = ev.target.closest('a.ln');
+  if (a) { ev.preventDefault(); return follow(a.dataset.k, a.dataset.t, a.dataset.b); }
+  const g = ev.target.closest('[data-go]');
+  if (g) { ev.preventDefault(); closeSheet(); return g.dataset.go === 'back' ? back() : show(g.dataset.go); }
+  const x = ev.target.closest('[data-act]');
+  if (x) return act(x);
+  if (ev.target === veil) closeSheet();
+});
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !veil.hidden) closeSheet(); });
+window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h && h !== cur && valid(h)) show(h); });
+
+function start(d) {
+  load(d);
+  strip();
+  const h = location.hash.slice(1);
+  cur = valid(h) ? h : 'start';
+  render();
+}
+if (hot && hot.snapshot) hot.snapshot(() => ({calm: S.calm, taken: S.taken.slice()}));
+if (hot && hot.ready) hot.ready(start); else start(hot && hot.data);
+}
+</script>
+</body>
+</html>
