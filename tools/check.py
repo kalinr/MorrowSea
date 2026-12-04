@@ -8,7 +8,8 @@ import sys
 from collections import defaultdict
 
 from morrow import (BOOK_NAMES, CALM_EVENTS, CHARACTERS, GAME, all_entries,
-                    find_links, read_rules, segments)
+                    find_links, open_comments, read_rules, segments,
+                    strip_comments)
 
 
 def main():
@@ -32,7 +33,7 @@ def main():
 
     def check(text, context, where):
         nonlocal n_links
-        for ln in find_links(text, context):
+        for ln in find_links(strip_comments(text), context):
             n_links += 1
             t = ln.target
             if ln.kind == "same":
@@ -88,6 +89,11 @@ def main():
     print(f"{total} entries in {len(books)} books, {n_links} links checked.")
     for key, entries in books.items():
         print(f"  {BOOK_NAMES[key]}: {len(entries)} entries")
+    comments = list(open_comments())
+    if comments:
+        print(f"{len(comments)} open comment(s) from Kalin:")
+        for path, line, text in comments:
+            print(f"  {path}:{line}  (({text}))")
     for w in warnings:
         print(f"warning: {w}")
     for e in errors:

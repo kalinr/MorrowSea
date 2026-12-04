@@ -10,8 +10,8 @@ import re
 
 import markdown
 
-from morrow import (BOOKS, GAME, ROOT, ROUTES, all_entries, find_links,
-                    read_rules, segments)
+from morrow import (BOOKS, COMMENT_RE, GAME, ROOT, ROUTES, all_entries,
+                    find_links, read_rules, segments)
 
 TEMPLATE = ROOT / "tools" / "play-template.html"
 OUT = ROOT / "play.html"
@@ -36,8 +36,17 @@ def linkify(text, context):
 
 
 def to_html(text, context):
+    # Kalin's ((comments)) become highlighted notes, and nothing inside them is linked.
+    notes = []
+
+    def hold(m):
+        notes.append(" ".join(m.group(1).split()))
+        return f"KCOMMENT{len(notes) - 1}KCOMMENT"
+
     md.reset()
-    out = md.convert(linkify(text, context))
+    out = md.convert(linkify(COMMENT_RE.sub(hold, text), context))
+    out = re.sub(r"KCOMMENT(\d+)KCOMMENT",
+                 lambda m: f'<mark class="kc">{html.escape(notes[int(m.group(1))])}</mark>', out)
     return out.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
 
 

@@ -8,8 +8,20 @@ Kalin directs and edits; Claude drafts. This repo is the source of truth for the
 - `notes/` holds the design doc, world bible, Act I outline, crossover contract, rules reasoning, writers' notes per book, and playtest reports.
 - `play.html` is built by `tools/build.py` from `game/`. Never edit it by hand.
 
+## Kalin's comments
+
+Kalin leaves comments inline, in double parentheses, anywhere in game/ or notes/: `((this feels too long))`. `python3 tools/check.py` lists every open one with its file and line, and the Play page shows them as highlighted notes. When asked to check comments:
+
+1. `git pull`, then run the checker to list them.
+2. Read only the lines around each one, and do what it asks.
+3. Delete the comment once it's handled. To ask something back, leave `((Claude: your question))` beside it and leave his comment in place.
+4. Commit, push and republish, then tell him in a line or two what each comment led to.
+
+Never write a comment of your own except to answer one of his.
+
 ## Every change
 
+0. `git pull` first: Kalin may have pushed edits or comments from his computer or phone.
 1. Edit the markdown with small, targeted edits.
 2. `python3 tools/check.py` must say OK. Read its warnings too.
 3. `python3 tools/build.py`, and commit play.html with the change so it opens from a local clone.

@@ -28,6 +28,10 @@ notes/           design: vision, world bible, Act I outline, crossovers,
 tools/           check.py (link checker), build.py (makes play.html)
 ```
 
+## Comments
+
+Put a comment anywhere in `game/` or `notes/` in double parentheses, right after the text it's about: `((this feels too long))`. Commit and push, then ask Claude to check comments. Each comment shows as a highlighted note in play.html until it's dealt with; Claude deletes it once handled, or answers beside it as `((Claude: ...))`.
+
 ## Working on it
 
 ```

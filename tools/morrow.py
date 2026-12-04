@@ -38,6 +38,9 @@ RULE_RE = re.compile(r"^## Rule card (\d+): (.+?)\s*$")
 FENCE_OPEN_RE = re.compile(r"^::: silent(?: (.+?))?\s*$")
 FENCE_CLOSE = ":::"
 
+# Kalin's inline comments: ((like this)), anywhere in game/ or notes/.
+COMMENT_RE = re.compile(r"\(\((.+?)\)\)", re.S)
+
 # One pass, most specific first, so "go to World Book 120" links the World Book.
 LINK_RE = re.compile(
     r"World Book entry (?P<wbe>\d+)"
@@ -161,3 +164,18 @@ def find_links(text, context):
 
 def all_entries():
     return {key: read_book(key) for key, _, _ in BOOKS}
+
+
+def strip_comments(text):
+    """Text with every ((comment)) removed, so comments never count as links."""
+    return COMMENT_RE.sub("", text)
+
+
+def open_comments():
+    """Yield (path relative to the repo, line number, comment text) for every
+    ((comment)) in game/ and notes/."""
+    for path in sorted([*GAME.rglob("*.md"), *(ROOT / "notes").rglob("*.md")]):
+        text = path.read_text(encoding="utf-8")
+        for m in COMMENT_RE.finditer(text):
+            line = text.count("\n", 0, m.start()) + 1
+            yield path.relative_to(ROOT), line, " ".join(m.group(1).split())
