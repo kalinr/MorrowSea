@@ -181,6 +181,32 @@ Every route stays inside the Calm until there's a boat.
 
 The harbor, shrine and shipwright's yard sit close together on the south shore, so all three boat paths start near each other. Minnow's sea caves and the Refusers' camp are a long walk away, so reaching them is a choice.
 
+## Act I names and lore
+
+Added by the Act I writers and approved by Kalin on Dec 4, 2026. All names are still placeholders.
+
+**Names**
+
+- Tobin Marr: Minnow's father, who grew up on Net-menders' row (the house with the blue shutter) and went to sea at sixteen. Pell, Ansa's husband, was his best friend. Old Teo lives at the end of the row.
+- Saul, the lighthouse keeper, made up the boat song fifty years ago; Tobin carved him the little boat.
+- Master Garrow, the guild's senior clerk on the island (past sixty, ledger chained to his wrist), and Fen, the counter clerk.
+- Hob's son Davin, lost from a sound boat on a calm day twelve years ago.
+- The carpenter's family name Carrick, on the council stone; the Refusers call him Chips. Orla (who leads the camp), her son Ned (seventeen), old Teague. Cobb the dockhand and his three girls. Ilsa and her daughter Tilly, from the row.
+- Edda, the widow from Casimir's opening, and her son Joss. Wenna, who keeps the Keepers' hall. Old Marra on the quay.
+- The six burned shrines in Tamsin's file: Little Tern, Sorrel, Hallow Quay, Kestle, Mardy Point, Brightwater.
+
+**Lore**
+
+- Tobin died aboard a trading ship anchored under the lighthouse on the night of the bargain, a few days after Minnow was born; that's why the mother bargained at this island's shrine. Tobin's own price came from his father's bargain for a boat. The account Tamsin feels was opened at this shrine that night.
+- Shrines have been burning across the outer isles. The factor sent Tamsin out to price them and find the arsonist; she landed the evening before this island's fire. The guild's file holds six earlier burnings; the carpenter has burned eleven in all, so the guild doesn't know them all.
+- The guild measures what a person owes in fathoms: how deep the cold goes into the stone under the broker's palm. A reading needs the broker standing in the sea at high tide, one hand on the stone and one on the person read. A reading usually costs ten gold. The guild charges a fee for wording a bargain (Hob's was forty gold, for a gift the sea never gave), and rereads each bargain a year later to price the next.
+- The guild's ledgers show the same small wind costing half a fathom twenty years ago, one fathom ten years ago and two this spring, while the catch falls; the two lines crossed in Year 206. The Clause that spreads a price across children has stood for a hundred and twenty-six years.
+- Hob's family joint is at the foot of every shrine pier: a seed for his descent from the Shipwright.
+- The carpenter's father's price was ten years of coughing, echoing the breath he bargained for.
+- The Windcaller's torn pages: what people can't pay, the sea pays out of her reefs, weed and fish, and the makers agreed to leave that out of the Covenant. White weed at the foot of a shrine is the sign. A council stone was cut for every village the Calm emptied.
+- Casimir's one knot was tied for his mother's bargains; before Act I he had never bargained himself.
+- The Old Grey is a great ray trapped in the Calm. It tows only for Minnow.
+
 ## Writing rules
 
 Every entry follows these, so the stories stay consistent and keep their depth across hundreds of entries.
@@ -200,6 +226,7 @@ Every entry follows these, so the stories stay consistent and keep their depth a
 - **Every price echoes its gift,** and is hinted at before the choice.
 - **No villains without reasons.** Every group is partly right and partly blind.
 - **Ask questions; don't deliver morals.** The narrator never states the lesson.
+- **Life lessons come from people.** Kalin wants plenty of practical life advice in the game, in the spirit of his "50 Life Lessons in 5 Minutes". Characters give it in dialogue, and player characters in their own thoughts, never the World Book's voice. The biggest ones are offered as a choice: take it to heart or push back, with a reason for each, and a mark later entries read. Advice that clashes with the 14+ rating or the game's neutrality on belief is said by someone whose worldview fits, as their own view. The lesson bank is in notes/outlines/README.md.
 - **Players notice before characters do.** Plant small wrong details early, in the text read aloud.
 - **Children are people, not plot devices.** Minnow has his own wants, jokes and choices.
 - **Leave room for ordinary life and humor:** festivals, gossip, sayings, the carpenter's private jokes.

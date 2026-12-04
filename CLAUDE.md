@@ -6,6 +6,7 @@ Kalin directs and edits; Claude drafts. This repo is the source of truth for the
 
 - `game/` is only what a player sees. Design talk, change notes and reasoning go in `notes/`, never in `game/`.
 - `notes/` holds the design doc, world bible, Act I outline, crossover contract, rules reasoning, writers' notes per book, and playtest reports.
+- `notes/outlines/` holds Kalin's candidate outlines for the rest of the story, one per chat. Writing one? Read `notes/outlines/README.md` first.
 - `play.html` is built by `tools/build.py` from `game/`. Never edit it by hand.
 
 ## Kalin's comments
@@ -70,4 +71,4 @@ The full list is in `notes/world-bible.md` under Writing rules. The ones that br
 - Public names only in text read aloud: "the carpenter", never his secret.
 - Crossovers never say who or why. Secret marks live inside silent boxes.
 - Ask questions; don't preach. Children are people, not plot devices.
-- Kalin approves new names and lore before they go into the world bible; until then, list them in the outline under "Proposed names and lore".
+- Kalin approves new names and lore before they go into the world bible; until then, list them under "Proposed names and lore" in the outline that introduces them.

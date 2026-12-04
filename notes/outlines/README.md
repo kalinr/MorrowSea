@@ -1,0 +1,165 @@
+# Outlines for the rest of the story
+
+Kalin is collecting several outlines for everything after Act I, each written in a separate chat, so he can pick one or combine the best parts. This is the brief every outline works from. Read it, then the notes it points to, then write.
+
+## Before you start
+
+1. `git pull`.
+2. Read notes/design-doc.md, notes/world-bible.md (including "Act I names and lore") and notes/act-1-outline.md. Then read every character's farewell (entry 198 in each book) and World Book 199, which show what Act I leaves open. notes/book-notes.md lists the marks each book sets.
+3. Read the "Outlines so far" table at the bottom of this file, but don't open the other outlines. Kalin wants independent takes, not variations on one.
+4. Kalin has already answered the questions in this brief; don't ask them again. Ask him only if something truly blocks you, and otherwise put questions in your outline's last section.
+
+## Decided for every outline
+
+- **Length:** about 15 hours of play in all. Act I is about 2.5 hours and 38,000 words, so the rest is about 12 to 13 hours over about five more sessions, and no more than about 200,000 more words. Regions can merge or drop out to fit.
+- **Starting point:** Act I exactly as drafted, with Kalin's answers to the playtest questions (he took the recommended or drafted option on all 13; see notes/playtests/report.md). The bargains Act I can strike are Healing, Gold, Strength, Wits, Courage, A ship, Wind for the boat, The island's wind (world keyword Asked alone) and Casimir's A sign. Their prices come due after Act I.
+- **Endings:** at least the three in the design doc: destroy the Morrow, teach responsible use, and the Morrow consumes the world. More are welcome. The ending comes from the table's final choice plus the state of the world. No ending is free, and "teach responsible use" must not read as the obvious right answer. Every character gets an epilogue that reads their own marks. Each ending treats the mother and Minnow's forgetting differently, and Minnow gets the final say over how he is used (design doc).
+- **Canon:** the design doc and the world bible. The design doc's "possible answer to the mystery" is the working answer. An outline may change it, but must say what it changed and why.
+- **Cast:** the four player characters; Ione and Auda as supporting characters; the three living makers (the Lawgiver, the Healer and the Merchant). The seven regions in the world bible may be merged, dropped or reshaped.
+- **Writing rules:** every entry the outline implies has to be writable under the world bible's Writing rules. Content stays 14+, and the game never says any belief is true.
+
+## Varies by outline: the shape
+
+Kalin chose to let each outline pick its own overall shape, so the options differ. Pick one that no outline in the table below has used. Some shapes, as a starting point only:
+
+- **Open sea:** the regions in any order while the Calm spreads, then a gathered finale.
+- **Fixed acts:** Act II, Act III and so on, in a set order.
+- **Hybrid:** a fixed spine of key acts, with open sailing between them.
+- **Something else:** one long voyage the crew can split; a calendar of festivals; the crew scattered and reunited; a story told across a generation.
+
+If every shape you can think of is taken, vary the emphasis instead (whose story drives the middle, where the mystery breaks open, how the endings branch), and say in your Shape line how yours differs.
+
+## Life lessons
+
+Kalin wants plenty of practical life advice baked into the story, in the spirit of his piece "50 Life Lessons in 5 Minutes" (https://www.kalinflash.com/50-life-lessons-in-5-minutes/). They don't all need to tie to the core theme. His answers:
+
+- **Characters say them, never the narrator.** People give advice in dialogue, and player characters can arrive at it in their own thoughts. The World Book's voice and the instructions never state a lesson.
+- **The biggest ones are choices.** At a few key moments, someone offers a character a lesson, and the player decides whether to take it to heart or push back, with a reason for each like every choice. Write a mark (suggested form: *Took to heart: Ask for help* or *Pushed back: Ask for help*) that later entries and the epilogues read. Expect two or three per character across the campaign. Every other lesson is simply spoken.
+- **Lessons that clash with the game's rules are said by someone they fit,** as that person's own view. The rules in question are the 14+ rating and the game's neutrality on belief (in this world the sea really does answer). So "spirituality's claims don't describe the real world" belongs to a Quiet Shore skeptic. Altered states become free diving, held breath, long night watches, music, dancing and awe, never drugs. Lying to the police becomes lying to the guild's enforcers or a harbor watch.
+- **Craft:** put lessons in the world's own terms (tides, ledgers, wind, nets), and never quote real people. Give each to someone who has earned it, often a flawed person: good advice from a fraud is Casimir's whole story. A lesson can be argued with, and is better for it. One or two per entry at most.
+
+Every outline includes a lesson map: who voices which lessons and where, plus the lesson choices and their marks.
+
+### Kalin's list
+
+Paraphrased from the original, with some pairs combined. The voices are suggestions.
+
+| # | Lesson | Natural voices |
+| --- | --- | --- |
+| 1 | Seek experiences over pleasures, and don't feel guilty about your guilty pleasures | Ione, Auda |
+| 2 | Don't judge people openly, but you don't have to trust them or spend time with them | The mother, about brokers; Refusers |
+| 3 | Get along with people, or leave | Auda, who left; any ship's crew |
+| 4 | Don't let emotional manipulators use you | Tamsin, about the Merchant; Edda, about Casimir |
+| 5 | Care more about real effects than feelings, but remember feelings have real effects too | The Healer; Tamsin |
+| 6 | Watch how someone treats other people; that's how they'll treat you | Master Garrow; dockhands; the two islands of the Strait |
+| 7 | Don't assume your friend is the good guy | Ned, about the carpenter; any crewmate |
+| 8 | Treat people the way they want to be treated, not the way you'd want to be | Casimir, teaching; Minnow, wanting to be treated as a person |
+| 9 | Weigh the long run, even when doing right makes people angry now | The Lawgiver; the mother |
+| 10 | Punishment and revenge rarely help in the long run | The carpenter, the hard way; the Healer |
+| 11 | Listen to your gut, but don't trust it blindly | Old Breath sailors; Tamsin |
+| 12 | Let evidence settle arguments, knowing some choices come before the evidence does | Tamsin; a Quiet Shore scholar |
+| 13 | Build your picture of the world from what you can see and check, not what you're told | Quiet Shore skeptics; Tamsin |
+| 14 | Make room for the spiritual, while seeing its claims as stories (only ever as one character's view) | A Quiet Shore skeptic |
+| 15 | Learn how your own mind works, and be honest about it | Casimir; the Healer |
+| 16 | Don't believe it until you see it, within reason | Tamsin; Minnow, who sees what others don't |
+| 17 | Hold beliefs as odds, not certainties | Tamsin's ledger habits; the Lawgiver |
+| 18 | Embrace the unknown | Auda; Ione; and, ironically, every bargain |
+| 19 | Every person matters equally, including the ones you oppose | The Healer; Ione |
+| 20 | Don't assume safety should outrank fun | Ione; Auda, to the mother about Minnow |
+| 21 | Do what's right rather than what's legal, if you can get away with it | Refusers; Tamsin, breaking guild rules |
+| 22 | Live well below your means, and put the rest to work | Hob; ironically, the Merchant |
+| 23 | Think about what your spending does to your neighbors and the world | Anyone in the Strait; prices that land on strangers |
+| 24 | Admit mistakes quickly | The Lawgiver; Casimir's arc |
+| 25 | Don't lie, though lying to those with power over you can be the moral choice | The mother, to the guild; Refusers |
+| 26 | Beware people who use big words to steer you | Fishers, about broker wording; Edda |
+| 27 | Ask why things are done this way, especially when the answer is "tradition" | Minnow; anyone who questions the Keepers |
+| 28 | Set big goals and small ones, and accept that some failure is worth it | Hob; Ione |
+| 29 | Seek altered states of mind (in this game: the deep, held breath, the night watch, music, awe) | Auda; festival dancers; night-watch sailors |
+| 30 | Don't be afraid to cry, even if you don't do it in public | Ione, to the carpenter; the Healer |
+| 31 | Write about your feelings to understand them | Tamsin, keeping a ledger of her own; the mother, keeping memories |
+| 32 | Consider how you affect the world, because you always do | The Healer; Tamsin |
+| 33 | You'll regret what you didn't do more than what you did | Ione; Auda, from the other side |
+| 34 | Make yes your default answer | Ione |
+| 35 | Make the world better through what you buy and what you do | The Strait; Hob |
+| 36 | Do business with people whose ethics you respect | Market folk on the guild; Refuser traders |
+| 37 | Eat fewer processed foods, without being rigid about it (in-world: fish and greens over market sugar) | A cook; the Healer, lightly |
+| 38 | Natural isn't always better, though it often is | The Healer |
+| 39 | Don't assume a clever invention will solve your problems | Anyone, about the Morrow; the Merchant believes the opposite |
+| 40 | Reconnect with nature | Auda; Minnow |
+| 41 | Help enemies become better people, instead of only fighting them | Whoever reaches the Merchant or Garrow |
+| 42 | Talk openly, even when it's uncomfortable | The mother and Minnow |
+| 43 | Try every avenue when solving a problem | Hob; the finale |
+| 44 | Don't tell others how to live; better a hypocrite than someone who doesn't care | Keepers and Refusers, at each other |
+| 45 | Don't let any one person, faith or source decide how you live | Casimir's followers, learning to leave him |
+
+### More in the same style
+
+Plain, practical, a little blunt. Suggested voices in brackets.
+
+- Some things are yours to change and some aren't; spend yourself on the first kind. [a sailor, about weather]
+- When you can't change the wind, trim the sail. [any sailor]
+- A chart is not the sea. [a navigator; Tamsin, about her ledgers]
+- Small things done every day beat big things done once. [Hob; net-menders]
+- Don't decide anything big while you're angry, hungry or tired. [the Healer; an old captain]
+- Feelings are weather, not orders. [Auda]
+- Ask for help early; pride gets expensive. [Hob]
+- Say no to protect your yes. [the mother]
+- Most people are too busy worrying about themselves to judge you. [Ione]
+- Listen to understand, not to answer. [Casimir; Tamsin, learning]
+- Hard conversations only get harder with time. [the mother]
+- Hold strong opinions loosely. [the Lawgiver]
+- Before you choose, ask "and then what?" [Tamsin]
+- Don't throw good effort after bad because of what you've already spent. [a captain, about a wreck]
+- Rest is part of the work. [the Healer]
+- Leave a place better than you found it. [Refusers breaking camp; Minnow]
+- Gratitude is a habit, not a feeling you wait for. [Mother Deep fishers]
+- Apologize without "but". [Casimir]
+- Forgiveness is mostly for the one who forgives. [the carpenter's arc]
+- Grief hurts because you loved; don't wish the love away to stop the hurt. [the Healer; Saul]
+- Start before you feel ready. [Ione]
+- What you do every day says more than what you say you believe. [Refusers, about Keepers]
+- A debt is a promise your future self has to keep. [Tamsin]
+- Make the right choice the easy one: change your surroundings, not just your willpower. [Hob; a Keeper about her cord]
+- Money buys freedom from some problems, never from yourself. [a rich widow in the Counting Isles]
+- Don't confuse being busy with being useful. [Master Garrow]
+- People change when they feel understood, rarely when they feel cornered. [the Healer; Casimir]
+- Your attention is worth more than your gold; spend it as carefully. [Tamsin]
+- Be kind to the person you'll be in ten years. [the Lawgiver; Auda, regretfully]
+- You can't be everything to everyone; choose your few. [Auda]
+- Let children make small mistakes, so they can survive the big ones. [Auda, to the mother]
+- Notice what you're grateful for while it's still here. [the mother, once she understands Ebb]
+
+## Format for an outline
+
+File: `notes/outlines/outline-<short-name>.md`. Start it like this:
+
+```
+# Outline: <title>
+
+Shape: <one sentence>
+```
+
+Then these sections, in this order:
+
+1. **At a glance:** one paragraph, and a table of acts with sessions and hours.
+2. **How the story moves:** the structure, the soft clock, and travel.
+3. **The acts:** beats, places, world events and crossovers.
+4. **Character arcs:** for each of the four, what they want after Act I, their beats, their key choices, their piece of the mystery, and the lesson their arc lives out.
+5. **Supporting cast:** Ione, Auda, the makers and recurring people.
+6. **The mystery:** what's revealed where, and in what order.
+7. **Endings:** what leads to each, what it costs, each character's epilogue, and how the forgetting ends.
+8. **Lesson map.**
+9. **Word budget:** rough words per act, under the 200,000 cap.
+10. **Proposed names and lore,** for Kalin's OK.
+11. **Open questions** for Kalin.
+
+About 5,000 to 8,000 words, in the plain style of the other notes: complete sentences, tables where they help.
+
+## When you finish
+
+Add a row to the table below, run `python3 tools/check.py` (it should say OK), then commit only your outline and the new row, and push. Don't change game/ or the other notes; if your outline needs a change elsewhere, list it under its open questions.
+
+## Outlines so far
+
+| Outline | Shape | Written |
+| --- | --- | --- |

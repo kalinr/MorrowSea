@@ -25,6 +25,7 @@ game/            only what a player sees
   map.svg          the island's route sketch
 notes/           design: vision, world bible, Act I outline, crossovers,
                  rules reasoning, writers' notes, playtest reports
+  outlines/        candidate outlines for the rest of the story
 tools/           check.py (link checker), build.py (makes play.html)
 ```
 

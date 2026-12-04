@@ -2,7 +2,7 @@
 
 The starting island, from Windday morning to the boat crossing the edge of the Calm. This is the playable test version and the tutorial, about 2 to 3 hours of play.
 
-Updated in revision 1 to match the drafted books: every entry is now Drafted, the beats and numbers follow what was written, and new names and lore are listed near the end as proposed, for Kalin's OK. Revision 2 (after the cycle 2 playtests) added a farewell, entry 198, to every character book, two return crossovers (C7 and C8), and a single ending: World Book 199 is read once for the whole table, and an early boat's crossing is World Book 155.
+Updated in revision 1 to match the drafted books: every entry is now Drafted, the beats and numbers follow what was written, and new names and lore were listed as proposed; Kalin approved them on Dec 4, 2026, and they now live in the world bible. Revision 2 (after the cycle 2 playtests) added a farewell, entry 198, to every character book, two return crossovers (C7 and C8), and a single ending: World Book 199 is read once for the whole table, and an early boat's crossing is World Book 155.
 
 ## Numbering and entry format
 
@@ -212,31 +212,9 @@ Each character finds a different first piece of the mystery, and the best moment
 | Casimir and the carpenter | At the ruins, Casimir can tell him the truth about the stone, or let him smash it (C5) |
 | Casimir and Tamsin | At the town meeting, the guild's price against his voice |
 
-## Proposed names and lore (for Kalin's OK)
+## Names and lore added in Act I
 
-All names are placeholders. Everything here was added by the revision 1 writers and is used consistently across the books. None of it is in the world bible yet.
-
-**Names**
-
-- Tobin Marr: Minnow's father, who grew up on Net-menders' row (the house with the blue shutter) and went to sea at sixteen. Pell, Ansa's husband, was his best friend. Old Teo lives at the end of the row.
-- Saul, the lighthouse keeper, made up the boat song fifty years ago; Tobin carved him the little boat.
-- Master Garrow, the guild's senior clerk on the island (past sixty, ledger chained to his wrist), and Fen, the counter clerk.
-- Hob's son Davin, lost from a sound boat on a calm day twelve years ago.
-- The carpenter's family name Carrick, on the council stone; the Refusers call him Chips. Orla (who leads the camp), her son Ned (seventeen), old Teague. Cobb the dockhand and his three girls. Ilsa and her daughter Tilly, from the row.
-- Edda, the widow from Casimir's opening, and her son Joss. Wenna, who keeps the Keepers' hall. Old Marra on the quay.
-- The six burned shrines in Tamsin's file: Little Tern, Sorrel, Hallow Quay, Kestle, Mardy Point, Brightwater.
-
-**Lore**
-
-- Tobin died aboard a trading ship anchored under the lighthouse on the night of the bargain, a few days after Minnow was born; that's why the mother bargained at this island's shrine. Tobin's own price came from his father's bargain for a boat. The account Tamsin feels was opened at this shrine that night.
-- Shrines have been burning across the outer isles. The factor sent Tamsin out to price them and find the arsonist; she landed the evening before this island's fire. The guild's file holds six earlier burnings; the carpenter has burned eleven in all, so the guild doesn't know them all.
-- The guild measures what a person owes in fathoms: how deep the cold goes into the stone under the broker's palm. A reading needs the broker standing in the sea at high tide, one hand on the stone and one on the person read. A reading usually costs ten gold. The guild charges a fee for wording a bargain (Hob's was forty gold, for a gift the sea never gave), and rereads each bargain a year later to price the next.
-- The guild's ledgers show the same small wind costing half a fathom twenty years ago, one fathom ten years ago and two this spring, while the catch falls; the two lines crossed in Year 206. The Clause that spreads a price across children has stood for a hundred and twenty-six years.
-- Hob's family joint is at the foot of every shrine pier: a seed for his descent from the Shipwright.
-- The carpenter's father's price was ten years of coughing, echoing the breath he bargained for.
-- The Windcaller's torn pages: what people can't pay, the sea pays out of her reefs, weed and fish, and the makers agreed to leave that out of the Covenant. White weed at the foot of a shrine is the sign. A council stone was cut for every village the Calm emptied.
-- Casimir's one knot was tied for his mother's bargains; before Act I he had never bargained himself.
-- The Old Grey is a great ray trapped in the Calm. It tows only for Minnow.
+Approved by Kalin on Dec 4, 2026, and moved into the world bible under "Act I names and lore".
 
 ## Entry budget and next steps
 
@@ -250,6 +228,6 @@ Act I is drafted: 120 entries, about 38,000 words across the books counting inst
 
 ### Next steps
 
-1. Kalin's review of the questions in notes/playtests/report.md and the proposed names and lore above.
+1. Done Dec 4, 2026: Kalin took the recommended or drafted option on every question in notes/playtests/report.md and approved the new names and lore.
 2. The "Not done yet" items from revision 2 (listed in notes/playtests/report.md).
 3. A third playtest cycle on the revised Act I, ideally at a slower pace so it fits within usage limits.

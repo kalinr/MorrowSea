@@ -51,6 +51,8 @@ Claude agents played Act I, reported on mechanics and story, and revised the gam
 
 ## Questions only you can answer
 
+**Answered Dec 4, 2026:** Kalin took the recommended or drafted option on all 13. Only item 2 needs work (the shore path, now on the to-do list below); the names and lore in 9, 10 and 13 are now in the world bible.
+
 1. A bargain moves the Calm marker forward one box, the tide turning while you stand in the water. Is that acceptable as "story-only" (time, not a stated price)? Recommended: yes.
 2. Moves were about half of all actions in every table. Add a shore path from the shrine (2) to the yard (3), or a free Explore after a Move? Recommended: the path first.
 3. In Tamsin's 118, the mother's player decides, out loud, whether the boy answers Tamsin. This happens outside the C-code system. Keep it? Recommended: yes.
@@ -74,6 +76,7 @@ Claude agents played Act I, reported on mechanics and story, and revised the gam
 - **Downtime.** Proposal: a battle against a single character resolves in one test.
 
 **Rules and cards**
+- Add a shore path between the Tide shrine (2) and the Shipwright's yard (3): map.svg, the route table in the world bible and Act I outline, and any entry that lists routes (approved Dec 4).
 - Concrete effects for Hunted and Arsonist named.
 - Fix card text gaps: Old timber's "Heavy", the Wind-whistle, and Rule card 4's line about unique cards.
 - World Book 5 and 6 need "only if nobody has it" lines.
