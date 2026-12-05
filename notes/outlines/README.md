@@ -166,3 +166,4 @@ Add a row to the table below, run `python3 tools/check.py` (it should say OK), t
 | Outline | Shape | Written |
 | --- | --- | --- |
 | [The Low Water](outline-low-water.md) | Open sea: five regions in any order while the Calm spreads, then a gathered finale at the lowest tide in two hundred years | Dec 4, 2026 |
+| [What the Tide Remembers](outline-tide-remembers.md) | A story told across a generation: three fixed acts in Year 211 end in a first answer that buys ten years, then two acts in Year 221 return to the same places for the final choice | Dec 4, 2026 |
