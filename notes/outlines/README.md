@@ -12,7 +12,8 @@ Kalin is collecting several outlines for everything after Act I, each written in
 ## Decided for every outline
 
 - **Length:** about 15 hours of play in all. Act I is about 2.5 hours and 38,000 words, so the rest is about 12 to 13 hours over about five more sessions, and no more than about 200,000 more words. Regions can merge or drop out to fit.
-- **Starting point:** Act I exactly as drafted, with Kalin's answers to the playtest questions (he took the recommended or drafted option on all 13; see notes/playtests/report.md). The bargains Act I can strike are Healing, Gold, Strength, Wits, Courage, A ship, Wind for the boat, The island's wind (world keyword Asked alone) and Casimir's A sign. Their prices come due after Act I.
+- **Starting point:** Act I as drafted, with Kalin's answers to the playtest questions (he took the recommended or drafted option on all 13; see notes/playtests/report.md). The bargains Act I can strike are Healing, Gold, Strength, Wits, Courage, A ship, Wind for the boat, The island's wind (world keyword Asked alone) and Casimir's A sign. Their prices come due after Act I.
+- **Changes to Act I are welcome as suggestions.** If your story would be stronger with a different opening, a new seed planted on the island, a changed character opening (entry 0), a different farewell or a new mark, propose it in your outline's "Suggested changes to Act I" section: what to change, where, and what it sets up. Don't edit Act I yourself; Kalin decides.
 - **Endings:** at least the three in the design doc: destroy the Morrow, teach responsible use, and the Morrow consumes the world. More are welcome. The ending comes from the table's final choice plus the state of the world. No ending is free, and "teach responsible use" must not read as the obvious right answer. Every character gets an epilogue that reads their own marks. Each ending treats the mother and Minnow's forgetting differently, and Minnow gets the final say over how he is used (design doc).
 - **Canon:** the design doc and the world bible. The design doc's "possible answer to the mystery" is the working answer. An outline may change it, but must say what it changed and why.
 - **Cast:** the four player characters; Ione and Auda as supporting characters; the three living makers (the Lawgiver, the Healer and the Merchant). The seven regions in the world bible may be merged, dropped or reshaped.
@@ -150,14 +151,15 @@ Then these sections, in this order:
 7. **Endings:** what leads to each, what it costs, each character's epilogue, and how the forgetting ends.
 8. **Lesson map.**
 9. **Word budget:** rough words per act, under the 200,000 cap.
-10. **Proposed names and lore,** for Kalin's OK.
-11. **Open questions** for Kalin.
+10. **Suggested changes to Act I,** if any (optional).
+11. **Proposed names and lore,** for Kalin's OK.
+12. **Open questions** for Kalin.
 
 About 5,000 to 8,000 words, in the plain style of the other notes: complete sentences, tables where they help.
 
 ## When you finish
 
-Add a row to the table below, run `python3 tools/check.py` (it should say OK), then commit only your outline and the new row, and push. Don't change game/ or the other notes; if your outline needs a change elsewhere, list it under its open questions.
+Add a row to the table below, run `python3 tools/check.py` (it should say OK), then commit only your outline and the new row, and push. Don't change game/ or the other notes. Changes your outline needs in Act I go in its "Suggested changes to Act I" section, and anything else under its open questions.
 
 ## Outlines so far
 
