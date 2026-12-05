@@ -38,7 +38,7 @@ Version 1 is a print-and-play Morrow Sea campaign for 1 to 4 players with 4 char
 | Failure | No permanent death | Failure changes the story instead of ending it. |
 | Length | About 15 to 25 hours over 6 to 10 sessions | Sets the size of the map and the books. |
 | Writing | I draft, you direct and edit |  |
-| Characters | The mother and Minnow, the shrine-burner, Casimir and Tamsin. Ione and Auda become supporting characters | Mother and son, with mutual forgetting as the price of her bargain. The shrine-burner is a man, saved by his father's bargain. |
+| Characters | The mother and Minnow, the shrine-burner, Casimir and Tamsin | Mother and son, with mutual forgetting as the price of her bargain. The shrine-burner is a man, saved by his father's bargain. |
 | Crisis | The Long Calm | The winds failed for a generation. The makers' first bargain was for wind. |
 | Onboarding | Almost nothing to read before play: the Start Here card, the character card fronts, and a short read-aloud Prologue | No history or how-it-works exposition. The world is revealed through character-driven entries, starting in the middle of the action. |
 | The makers | A council of about thirty approved the Morrow, led by five | Popular memory keeps only the five, and many believe a few evil people forced it on the isles. |
@@ -117,7 +117,7 @@ The makers' story is the story of many world-changing inventions, from credit to
 
 ## Characters
 
-The four player characters are the mother and Minnow, the shrine-burner, Casimir and Tamsin. Ione and Auda become supporting characters in the World Book, and Ione's remaining season is a candidate for the soft clock. All names are placeholders, to be reworked later.
+The four player characters are the mother and Minnow, the shrine-burner, Casimir and Tamsin. All names are placeholders, to be reworked later.
 
 | Character | Role | Group | Leans | The question their story asks |
 | --- | --- | --- | --- | --- |
@@ -125,8 +125,6 @@ The four player characters are the mother and Minnow, the shrine-burner, Casimir
 | The shrine-burner | Player character | Refusers | Body, Mind | Can you be grateful for a gift you never asked for? |
 | Casimir Lume | Player character | Keepers | Mind, Spirit | Does a good message survive the exposure of a false messenger? |
 | Tamsin Vey | Player character | Tidebrokers | Mind | Are you responsible for a harm you only write down? |
-| Ione Taveri | Supporting | Most people |  | What makes a life well spent: its length, what it gives, or how fully it's lived? |
-| Auda Kell | Supporting | None |  | Is a life lived for yourself a life well lived? |
 
 ### The mother and Minnow
 
@@ -182,31 +180,6 @@ The four player characters are the mother and Minnow, the shrine-burner, Casimir
 - **Plays like:** Mind. Records, ciphers, and access to guild halls.
 - **A moment:** Tamsin finds her own name in a ledger: a bargain her mother made years ago, the price still unpaid, assigned to her.
 
-### Ione Taveri (supporting)
-
-*A young woman with one season left to live, because she sold forty years to end her island's famine.*
-
-- **Who she is:** To her island she's a saint. She hates it.
-- **The wound:** She did the brave thing. Now everyone she saved wants her to act like a hero, and she just wants an ordinary season: to fall in love, to dance badly, to be allowed to be afraid.
-- **Wants and needs:** She wants to fit a lifetime into one season. She needs to discover that a life's worth isn't measured by its length or by its list of achievements.
-- **The modern lesson:** Success measured in achievements versus a life actually lived. Caring for future you, when there is almost no future you left.
-- **Her piece of the mystery:** Her island's miracle harvest came from somewhere. That same year, the fishing failed on the island across the strait. Prices land on strangers too.
-- **Plays like:** Body and Spirit. Strong, reckless and fearless, because she has nothing left to lose.
-- **A moment:** A Tidebroker offers to sell Ione back ten of her years. The price isn't stated. She wants it more than she has ever wanted anything.
-- **Extra use:** Her season can work as a personal clock, or as the whole campaign's soft clock.
-
-### Auda Kell (supporting)
-
-*The oldest woman in the isles, who has never bargained, and has come back to the sea to die on her own terms.*
-
-- **Who she is:** A legendary reef diver, called Old Ebb by sailors. Sharp-tongued, unsentimental, and more at home underwater than anywhere else.
-- **The wound:** Decades ago she left her husband and children to dive the outer reefs. She has had a long, free, selfish life, and her grandchildren don't know her face.
-- **Wants and needs:** She wants one last dive into the deep water beyond the shrines. She needs to make peace with the family she left before she goes.
-- **The modern lesson:** Connection with nature, accepting death, and what our freedom costs the people we leave behind.
-- **Her piece of the mystery:** Below the shrines, the reefs are dying. The Morrow hasn't only been taking from people. The sea has been paying too.
-- **Plays like:** Spirit and Body. Diving, reading tides and weather, and sea creatures as companions.
-- **A moment:** Auda meets her granddaughter for the first time, a Tidebroker apprentice, who asks her coldly whether it was worth it. If Tamsin is in the game, that granddaughter can be Tamsin.
-
 ### Fault lines
 
 | Pair | The tension |
@@ -216,9 +189,6 @@ The four player characters are the mother and Minnow, the shrine-burner, Casimir
 | The shrine-burner and Tamsin | Saboteur and record-keeper: every shrine he burns becomes an entry in her books |
 | Casimir and the mother/Minnow | An unpriced child would be the perfect symbol for Casimir's movement |
 | Tamsin and Casimir | Her ledgers can prove his lineage is false |
-| Ione and Tamsin | Tamsin knows what Ione's harvest cost the island across the strait |
-| Auda and Tamsin | Possibly grandmother and granddaughter |
-| Ione and Auda | One gave her years away for others; the other kept every one for herself |
 
 ### A possible answer to the mystery
 

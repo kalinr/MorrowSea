@@ -95,7 +95,7 @@ Spirit checks are about awe, gratitude, grief, forgiveness and belonging, never 
 
 ## The isles
 
-Seven regions for the full map, each carrying one theme and tied to one character's story.
+Seven regions for the full map, each carrying one theme. Most are tied to one character's story.
 
 | Region | What it is | Theme it carries | Tied to |
 | --- | --- | --- | --- |
@@ -103,8 +103,8 @@ Seven regions for the full map, each carrying one theme and tied to one characte
 | The Counting Isles | Rich harbor cities and the Tidebrokers' great hall | Success, wealth and complicity | Tamsin |
 | The Isle of the First Wind | Where the makers struck the first bargain, and the Keepers' heart | Faith, legacy and false prophets | Casimir |
 | The Dry Hills | Highlands where the Refusers live without touching the sea | Resentment, purity and grief | The shrine-burner |
-| The Strait | Ione's island, and the island that starved for it | Sacrifice, strangers' prices and empathy | Ione |
-| The Bleached Reach | Dying reefs where the sea's own payment shows | Nature and the bigger picture | Auda |
+| The Strait | Two islands across a strait: one that prospered from a bargain, and one that starved for it | Sacrifice, strangers' prices and empathy | Open |
+| The Bleached Reach | Dying reefs where the sea's own payment shows | Nature and the bigger picture | Open |
 | The Low Shrine | The first shrine, underwater except at the lowest tide in generations | The covenant itself, and the final choice | Minnow, and the endgame |
 
 ## The starting island (Act I)
@@ -239,7 +239,7 @@ Each has the default I'll use unless you change it.
 
 | # | Question | Default in use |
 | --- | --- | --- |
-| 1 | Is the spreading Calm the campaign's soft clock? | Yes. Alternatives: Ione's remaining season, or the countdown to the lowest tide at the Low Shrine |
+| 1 | Is the spreading Calm the campaign's soft clock? | Yes. Alternative: the countdown to the lowest tide at the Low Shrine |
 | 2 | Keep the Merchant leader's secret role in the Heir Clause? | Yes. It keeps the leaders from being simply innocent |
 | 3 | Is the old shipwright on the starting island connected to the dead Shipwright leader? | Yes, a descendant who doesn't know it |
 | 4 | Is the shrine-burner descended from a council member? | Yes. He finds his own family name on the council stone in the Calm-era ruins |

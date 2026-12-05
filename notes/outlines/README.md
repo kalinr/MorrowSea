@@ -16,7 +16,7 @@ Kalin is collecting several outlines for everything after Act I, each written in
 - **Changes to Act I are welcome as suggestions.** If your story would be stronger with a different opening, a new seed planted on the island, a changed character opening (entry 0), a different farewell or a new mark, propose it in your outline's "Suggested changes to Act I" section: what to change, where, and what it sets up. Don't edit Act I yourself; Kalin decides.
 - **Endings:** at least the three in the design doc: destroy the Morrow, teach responsible use, and the Morrow consumes the world. More are welcome. The ending comes from the table's final choice plus the state of the world. No ending is free, and "teach responsible use" must not read as the obvious right answer. Every character gets an epilogue that reads their own marks. Each ending treats the mother and Minnow's forgetting differently, and Minnow gets the final say over how he is used (design doc).
 - **Canon:** the design doc and the world bible. The design doc's "possible answer to the mystery" is the working answer. An outline may change it, but must say what it changed and why.
-- **Cast:** the four player characters; Ione and Auda as supporting characters; the three living makers (the Lawgiver, the Healer and the Merchant). The seven regions in the world bible may be merged, dropped or reshaped.
+- **Cast:** the four player characters and the three living makers (the Lawgiver, the Healer and the Merchant). Every other person in the story is yours to invent. The seven regions in the world bible may be merged, dropped or reshaped.
 - **Writing rules:** every entry the outline implies has to be writable under the world bible's Writing rules. Content stays 14+, and the game never says any belief is true.
 
 ## Varies by outline: the shape
@@ -47,9 +47,9 @@ Paraphrased from the original, with some pairs combined. The voices are suggesti
 
 | # | Lesson | Natural voices |
 | --- | --- | --- |
-| 1 | Seek experiences over pleasures, and don't feel guilty about your guilty pleasures | Ione, Auda |
+| 1 | Seek experiences over pleasures, and don't feel guilty about your guilty pleasures | Festival-goers; Old Breath sailors |
 | 2 | Don't judge people openly, but you don't have to trust them or spend time with them | The mother, about brokers; Refusers |
-| 3 | Get along with people, or leave | Auda, who left; any ship's crew |
+| 3 | Get along with people, or leave | Any ship's crew; Refusers, who left |
 | 4 | Don't let emotional manipulators use you | Tamsin, about the Merchant; Edda, about Casimir |
 | 5 | Care more about real effects than feelings, but remember feelings have real effects too | The Healer; Tamsin |
 | 6 | Watch how someone treats other people; that's how they'll treat you | Master Garrow; dockhands; the two islands of the Strait |
@@ -64,9 +64,9 @@ Paraphrased from the original, with some pairs combined. The voices are suggesti
 | 15 | Learn how your own mind works, and be honest about it | Casimir; the Healer |
 | 16 | Don't believe it until you see it, within reason | Tamsin; Minnow, who sees what others don't |
 | 17 | Hold beliefs as odds, not certainties | Tamsin's ledger habits; the Lawgiver |
-| 18 | Embrace the unknown | Auda; Ione; and, ironically, every bargain |
-| 19 | Every person matters equally, including the ones you oppose | The Healer; Ione |
-| 20 | Don't assume safety should outrank fun | Ione; Auda, to the mother about Minnow |
+| 18 | Embrace the unknown | Minnow; and, ironically, every bargain |
+| 19 | Every person matters equally, including the ones you oppose | The Healer |
+| 20 | Don't assume safety should outrank fun | Saul, to the mother about Minnow |
 | 21 | Do what's right rather than what's legal, if you can get away with it | Refusers; Tamsin, breaking guild rules |
 | 22 | Live well below your means, and put the rest to work | Hob; ironically, the Merchant |
 | 23 | Think about what your spending does to your neighbors and the world | Anyone in the Strait; prices that land on strangers |
@@ -74,19 +74,19 @@ Paraphrased from the original, with some pairs combined. The voices are suggesti
 | 25 | Don't lie, though lying to those with power over you can be the moral choice | The mother, to the guild; Refusers |
 | 26 | Beware people who use big words to steer you | Fishers, about broker wording; Edda |
 | 27 | Ask why things are done this way, especially when the answer is "tradition" | Minnow; anyone who questions the Keepers |
-| 28 | Set big goals and small ones, and accept that some failure is worth it | Hob; Ione |
-| 29 | Seek altered states of mind (in this game: the deep, held breath, the night watch, music, awe) | Auda; festival dancers; night-watch sailors |
-| 30 | Don't be afraid to cry, even if you don't do it in public | Ione, to the carpenter; the Healer |
+| 28 | Set big goals and small ones, and accept that some failure is worth it | Hob |
+| 29 | Seek altered states of mind (in this game: the deep, held breath, the night watch, music, awe) | Divers; festival dancers; night-watch sailors |
+| 30 | Don't be afraid to cry, even if you don't do it in public | The Healer; anyone, to the carpenter |
 | 31 | Write about your feelings to understand them | Tamsin, keeping a ledger of her own; the mother, keeping memories |
 | 32 | Consider how you affect the world, because you always do | The Healer; Tamsin |
-| 33 | You'll regret what you didn't do more than what you did | Ione; Auda, from the other side |
-| 34 | Make yes your default answer | Ione |
+| 33 | You'll regret what you didn't do more than what you did | The makers, from the other side |
+| 34 | Make yes your default answer | Minnow |
 | 35 | Make the world better through what you buy and what you do | The Strait; Hob |
 | 36 | Do business with people whose ethics you respect | Market folk on the guild; Refuser traders |
 | 37 | Eat fewer processed foods, without being rigid about it (in-world: fish and greens over market sugar) | A cook; the Healer, lightly |
 | 38 | Natural isn't always better, though it often is | The Healer |
 | 39 | Don't assume a clever invention will solve your problems | Anyone, about the Morrow; the Merchant believes the opposite |
-| 40 | Reconnect with nature | Auda; Minnow |
+| 40 | Reconnect with nature | Minnow |
 | 41 | Help enemies become better people, instead of only fighting them | Whoever reaches the Merchant or Garrow |
 | 42 | Talk openly, even when it's uncomfortable | The mother and Minnow |
 | 43 | Try every avenue when solving a problem | Hob; the finale |
@@ -102,10 +102,10 @@ Plain, practical, a little blunt. Suggested voices in brackets.
 - A chart is not the sea. [a navigator; Tamsin, about her ledgers]
 - Small things done every day beat big things done once. [Hob; net-menders]
 - Don't decide anything big while you're angry, hungry or tired. [the Healer; an old captain]
-- Feelings are weather, not orders. [Auda]
+- Feelings are weather, not orders. [an old sailor]
 - Ask for help early; pride gets expensive. [Hob]
 - Say no to protect your yes. [the mother]
-- Most people are too busy worrying about themselves to judge you. [Ione]
+- Most people are too busy worrying about themselves to judge you. [anyone, to Casimir]
 - Listen to understand, not to answer. [Casimir; Tamsin, learning]
 - Hard conversations only get harder with time. [the mother]
 - Hold strong opinions loosely. [the Lawgiver]
@@ -117,7 +117,7 @@ Plain, practical, a little blunt. Suggested voices in brackets.
 - Apologize without "but". [Casimir]
 - Forgiveness is mostly for the one who forgives. [the carpenter's arc]
 - Grief hurts because you loved; don't wish the love away to stop the hurt. [the Healer; Saul]
-- Start before you feel ready. [Ione]
+- Start before you feel ready. [Hob]
 - What you do every day says more than what you say you believe. [Refusers, about Keepers]
 - A debt is a promise your future self has to keep. [Tamsin]
 - Make the right choice the easy one: change your surroundings, not just your willpower. [Hob; a Keeper about her cord]
@@ -125,9 +125,9 @@ Plain, practical, a little blunt. Suggested voices in brackets.
 - Don't confuse being busy with being useful. [Master Garrow]
 - People change when they feel understood, rarely when they feel cornered. [the Healer; Casimir]
 - Your attention is worth more than your gold; spend it as carefully. [Tamsin]
-- Be kind to the person you'll be in ten years. [the Lawgiver; Auda, regretfully]
-- You can't be everything to everyone; choose your few. [Auda]
-- Let children make small mistakes, so they can survive the big ones. [Auda, to the mother]
+- Be kind to the person you'll be in ten years. [the Lawgiver]
+- You can't be everything to everyone; choose your few. [the Healer]
+- Let children make small mistakes, so they can survive the big ones. [anyone, to the mother]
 - Notice what you're grateful for while it's still here. [the mother, once she understands Ebb]
 
 ## Format for an outline
@@ -146,7 +146,7 @@ Then these sections, in this order:
 2. **How the story moves:** the structure, the soft clock, and travel.
 3. **The acts:** beats, places, world events and crossovers.
 4. **Character arcs:** for each of the four, what they want after Act I, their beats, their key choices, their piece of the mystery, and the lesson their arc lives out.
-5. **Supporting cast:** Ione, Auda, the makers and recurring people.
+5. **Supporting cast:** the makers and the recurring people your story adds.
 6. **The mystery:** what's revealed where, and in what order.
 7. **Endings:** what leads to each, what it costs, each character's epilogue, and how the forgetting ends.
 8. **Lesson map.**
@@ -168,3 +168,5 @@ Add a row to the table below, run `python3 tools/check.py` (it should say OK), t
 | [The Low Water](outline-low-water.md) | Open sea: five regions in any order while the Calm spreads, then a gathered finale at the lowest tide in two hundred years | Dec 4, 2026 |
 | [What the Tide Remembers](outline-tide-remembers.md) | A story told across a generation: three fixed acts in Year 211 end in a first answer that buys ten years, then two acts in Year 221 return to the same places for the final choice | Dec 4, 2026 |
 | [Lanterns on the Sand](outline-lanterns.md) | A calendar of festivals: five festivals on fixed days gather the crew wherever they are, with free sailing between; where each character stands decides which side of a festival they see, and the last is a council the crew gathers themselves | Dec 4, 2026 |
+
+The first three outlines were written while the brief still listed Ione and Auda as supporting characters. They've since been dropped from the cast, so treat them in those outlines as that outline's own proposal.
