@@ -11,24 +11,35 @@ Kalin is collecting several outlines for everything after Act I, each written in
 
 ## Decided for every outline
 
-- **Length:** about 15 hours of play in all. Act I is about 2.5 hours and 38,000 words, so the rest is about 12 to 13 hours over about five more sessions, and no more than about 200,000 more words. Regions can merge or drop out to fit.
+- **Length:** about 15 hours of play in all. Act I is about 2.5 hours and 38,000 words, so the rest is about 12 to 13 hours over about five more sessions, and no more than about 200,000 more words. Four regions at about two and a half hours each, plus the gathering and the finale, fill it.
 - **Starting point:** Act I as drafted, with Kalin's answers to the playtest questions (he took the recommended or drafted option on all 13; see notes/playtests/report.md). The bargains Act I can strike are Healing, Gold, Strength, Wits, Courage, A ship, Wind for the boat, The island's wind (world keyword Asked alone) and Casimir's A sign. Their prices come due after Act I.
 - **Changes to Act I are welcome as suggestions.** If your story would be stronger with a different opening, a new seed planted on the island, a changed character opening (entry 0), a different farewell or a new mark, propose it in your outline's "Suggested changes to Act I" section: what to change, where, and what it sets up. Don't edit Act I yourself; Kalin decides.
 - **Endings:** at least the three in the design doc: destroy the Morrow, teach responsible use, and the Morrow consumes the world. More are welcome. The ending comes from the table's final choice plus the state of the world. No ending is free, and "teach responsible use" must not read as the obvious right answer. Every character gets an epilogue that reads their own marks. Each ending treats the mother and Minnow's forgetting differently, and Minnow gets the final say over how he is used (design doc).
 - **Canon:** the design doc and the world bible. The design doc's "possible answer to the mystery" is the working answer. An outline may change it, but must say what it changed and why.
-- **Cast:** the four player characters and the three living makers (the Lawgiver, the Healer and the Merchant). Every other person in the story is yours to invent. The seven regions in the world bible may be merged, dropped or reshaped.
+- **Cast:** the four player characters and four makers: the three living ones (the Lawgiver, the Healer and the Merchant) and a fourth (see The shape). Every other person in the story is yours to invent.
+- **A joyful voice.** The four player characters' stories are heavy. Someone in the cast meets trouble as an adventure rather than a weight, and tries to teach the crew to see it that way: one or two of the makers, or a companion who joins early. They're the natural voice for lessons #1, #18, #20, #28, #33 and #34, and for "Start before you feel ready." Their view can be argued with like any lesson, and it has to hold up against real loss, not look away from it.
+- **No new big magic.** Every large-scale piece of magic, tradition and ritual is in place by the end of Act I: bargains at tide-shrines, alone or standing in the sea together; unstated prices that echo the gift; broker readings and wording; the Calm; Windday and its kites; the Five and the thirty-one; the Windcaller's journal; and the world bible's beliefs and customs. After Act I the crew adventures through a world that already works this way. Smaller magical stories along the way are welcome, such as one village's strange bargain, a creature like the Old Grey, or a shrine with a history of its own, as long as none of them changes the world or adds a new isle-wide festival, ritual, order or kind of power. If your endgame needs something the world bible has but Act I doesn't show yet (that some makers are still alive, say, or the first shrine), propose where Act I plants it, in "Suggested changes to Act I".
 - **Writing rules:** every entry the outline implies has to be writable under the world bible's Writing rules. Content stays 14+, and the game never says any belief is true.
 
-## Varies by outline: the shape
+## The shape
 
-Kalin chose to let each outline pick its own overall shape, so the options differ. Pick one that no outline in the table below has used. Some shapes, as a starting point only:
+Kalin set this shape on Dec 4, 2026, for every outline from here on. What varies is how each outline fills it.
 
-- **Open sea:** the regions in any order while the Calm spreads, then a gathered finale.
-- **Fixed acts:** Act II, Act III and so on, in a set order.
-- **Hybrid:** a fixed spine of key acts, with open sailing between them.
-- **Something else:** one long voyage the crew can split; a calendar of festivals; the crew scattered and reunited; a story told across a generation.
+- **Four regions, in any order.** After Act I the crew sails to four regions in whatever order they like while the Calm spreads. Each region is the heart of one character's story and the home or hiding place of one maker. The defaults: the Counting Isles (Tamsin), the Isle of the First Wind (Casimir), the Dry Hills (the carpenter), and one region for the mother and Minnow (the Bleached Reach, the Strait, or the two merged). The other world-bible regions merge into these or drop. Pair the makers with regions however serves the stories.
+- **The makers disagree.** Each maker has their own view of what should happen to the Morrow. In the world bible the Lawgiver wants to reform it, the Healer wants it ended, and the Merchant is in hiding with the secret of the Heir Clause. The crew has to find each one and bring them, and they can't make anyone agree.
+- **The gathering.** The crew brings the makers together, and the table chooses: undo what the makers did (destroy the Morrow), or set new limits and help people use it responsibly. If the crew fails, the Morrow consumes the world.
+- **The finale uses magic the players already know.** The makers' power is the bargain Act I teaches: people standing in the sea together at high tide, hands on the stone, as the Five did for the First Wind and as the islanders do in Act I. What makes the finale world-changing is who asks and what they ask, not a new ritual.
+- **Skipping a region.** The crew can risk a bargain to get past a region: to bring its maker to them, or to reach the maker without the voyage. Like every bargain, its price is unstated, echoes the gift and comes due later. The sea can't make anyone feel what they don't (world bible, How the Morrow works, rule 7), so a bargain can bring a maker, but never their agreement.
 
-If every shape you can think of is taken, vary the emphasis instead (whose story drives the middle, where the mystery breaks open, how the endings branch), and say in your Shape line how yours differs.
+### Still open: answer these in your outline
+
+Kalin hasn't settled these. Pick an answer, say why, and list any new names or lore under "Proposed names and lore".
+
+1. **The fourth maker.** Only three makers are alive. Options include one of the forgotten twenty-six council members, kept alive by a bargain like the other three (Act I already makes the thirty-one matter); the Windcaller, if walking into the sea in Year 61 didn't kill her; or an heir standing in for a dead leader (Hob is already seeded as the Shipwright's descendant).
+2. **Why the makers have to be together.** Nothing in Act I says so yet. Say what makes it true, how it fits the world bible's rules, and where Act I plants it.
+3. **Minnow's part.** In canon, Minnow is the one person who can reach the covenant itself, and he gets the final say over how he's used. Fit that together with the makers' gathering; don't drop it.
+4. **What failing means.** Say what happens if the crew reaches the end without every maker, or with a maker who won't agree. The pillars say failure changes the story rather than ending it, so consider endings that narrow or cost more, keeping the world's end for when the Calm runs out or the table chooses it.
+5. **Regions without their character.** With 1 to 3 players, at least one region has no player whose heart story it is. Every region has to work through its maker and its own people. Skipping one by bargain shouldn't cut a playing character's main story without the table knowing what it gives up.
 
 ## Life lessons
 
@@ -137,23 +148,23 @@ File: `notes/outlines/outline-<short-name>.md`. Start it like this:
 ```
 # Outline: <title>
 
-Shape: <one sentence>
+Shape: <one sentence on how your version of the four regions works>
 ```
 
 Then these sections, in this order:
 
-1. **At a glance:** one paragraph, and a table of acts with sessions and hours.
-2. **How the story moves:** the structure, the soft clock, and travel.
-3. **The acts:** beats, places, world events and crossovers.
+1. **At a glance:** one paragraph, and a table of the regions, the gathering and the finale, with sessions and hours.
+2. **How the story moves:** the soft clock, travel, how the crew learns where the makers are, and the bargain to skip a region.
+3. **The regions and the finale:** for each region, its maker, beats, places, world events and crossovers; then the gathering and the finale.
 4. **Character arcs:** for each of the four, what they want after Act I, their beats, their key choices, their piece of the mystery, and the lesson their arc lives out.
-5. **Supporting cast:** the makers and the recurring people your story adds.
+5. **Supporting cast:** the four makers (what each wants, and what it takes to bring them), the joyful voice, and the recurring people your story adds.
 6. **The mystery:** what's revealed where, and in what order.
-7. **Endings:** what leads to each, what it costs, each character's epilogue, and how the forgetting ends.
+7. **Endings:** what leads to each, what it costs, what happens without every maker, each character's epilogue, and how the forgetting ends.
 8. **Lesson map.**
-9. **Word budget:** rough words per act, under the 200,000 cap.
+9. **Word budget:** rough words per region and for the finale, under the 200,000 cap.
 10. **Suggested changes to Act I,** if any (optional).
 11. **Proposed names and lore,** for Kalin's OK.
-12. **Open questions** for Kalin.
+12. **Open questions** for Kalin, including your answers to the five under "Still open".
 
 About 5,000 to 8,000 words, in the plain style of the other notes: complete sentences, tables where they help.
 
@@ -169,4 +180,4 @@ Add a row to the table below, run `python3 tools/check.py` (it should say OK), t
 | [What the Tide Remembers](outline-tide-remembers.md) | A story told across a generation: three fixed acts in Year 211 end in a first answer that buys ten years, then two acts in Year 221 return to the same places for the final choice | Dec 4, 2026 |
 | [Lanterns on the Sand](outline-lanterns.md) | A calendar of festivals: five festivals on fixed days gather the crew wherever they are, with free sailing between; where each character stands decides which side of a festival they see, and the last is a council the crew gathers themselves | Dec 4, 2026 |
 
-The first three outlines were written while the brief still listed Ione and Auda as supporting characters. They've since been dropped from the cast, so treat them in those outlines as that outline's own proposal.
+The first three outlines were written before Kalin set the shape above and the no-new-big-magic rule, while the brief still listed Ione and Auda as supporting characters. Read them as earlier proposals, not as examples of the current brief.
